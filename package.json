@@ -1,0 +1,19 @@
+{
+  "name": "computer_store",
+  "version": "1.0.0",
+  "description": "Term project",
+  "license": "ISC",
+  "author": "Rupesh Rimal, Anish Bhatta, Saugat Lamichhane",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+   "sass-build": "sass --no-source-map scss:css",
+   "sass-watch": "sass --watch --no-source-map scss:css"
+  },
+  "devDependencies": {
+    "sass": "^1.94.2"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
